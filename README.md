@@ -1,4 +1,21 @@
 # Uniconf
+
+> [!NOTE]
+> ### 🚀 Recommended Production Release: QuantumChemistryGroup/Uniconf-3.0-beta
+>
+> A standalone, dependency-free **C11 / OpenMP** implementation and prebuilt static Linux x86-64 binaries:
+>
+> - Repository: https://github.com/QuantumChemistryGroup/Uniconf-3.0-beta
+>
+> **Key improvements:**
+> - Runs directly on a standard .xyz file (./uniconf mol.xyz) with automatic bond perception, UFF atom-type assignment, rotatable-bond / ring-flap detection, and template export/override (--geomprint / --readbond)
+> - Built-in Charge Assignment & Fragment-Wise QEq Polarization
+> - Standalone Static C11 / OpenMP Architecture (~2 MB, Zero Dependencies)
+> - Integrated Symmetry-Invariant Deduplication (Molcomp Engine Inside)
+> - Combines Sobol (1–40D) + Kronecker (41D+) quasi-random sampling with energy truncation (--top-energy) and parallel Farthest-Point Sampling (--max-conf) in symmetry-invariant RMSD space to deliver compact, non-redundant ensembles 
+> *For exact benchmark reproduction of the original manuscripts, use the legacy code in this repository.*
+
+
 This repository **Uniconf** contains:
 1) The Uniconf computer program for conformational search/sampling in isolated molecules and molecular clusters
 2) A few Python 3 scripts to prepare input files / analyse the Uniconf results (if needed)
